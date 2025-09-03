@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://kontextlora.christmas/sitemap.xml
+
+# Allow search engines to crawl all content
+Allow: /tools/
+Allow: /gallery/
+Allow: /tutorials/
+Allow: /blog/
+
+# SEO-friendly crawling
+Crawl-delay: 1
+
+# Block unnecessary paths (if any)
+Disallow: /admin/
+Disallow: /*.json$
+Disallow: /api/
+
+# Allow ads.txt
+Allow: /ads.txt
